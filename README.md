@@ -1,3 +1,71 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# runpodctl: Fast File Transfer Between Your PC and RunPod
+
+**The RunPod command line tool sends files between your computer and a pod and controls your pods. A SECourses batch file installs it on Windows and adds it to the PATH.**
+
+<a href="https://www.patreon.com/posts/87505171"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="RunPodCTL 1-Click Installer BAT for Fast RunPod File Transfers"></a>
+<a href="https://furkangozukara.com/apps/runpodctl-1-click-installer-bat-for-fast-runpod-file-transfers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=QN1vdGhjcRc"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[RunPodCTL 1-Click Installer BAT for Fast RunPod File Transfers](https://www.patreon.com/posts/87505171)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [runpod/runpodctl](https://github.com/runpod/runpodctl)
+
+runpodctl is the official RunPod tool for working with GPU pods from a terminal. You can start and stop pods and move models, datasets and results between a pod and your PC, or between two pods.
+
+This copy is from February 2023 and holds the chapter list of our RunPod tutorial, which the RunPod team also accepted into the original project. The SECourses installer downloads version 1.9.0 from the official releases.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=QN1vdGhjcRc"><img src="https://img.youtube.com/vi/QN1vdGhjcRc/maxresdefault.jpg" width="100%" alt="Don&#x27;t Hit Terminate! Run Stable Diffusion on RunPod Without Losing Your Files (2023 Full Guide)"></a><br><a href="https://www.youtube.com/watch?v=QN1vdGhjcRc"><b>Don&#x27;t Hit Terminate! Run Stable Diffusion on RunPod Without Losing Your Files (2023 Full Guide)</b></a><br><a href="https://furkangozukara.com/videos/ultimate-runpod-tutorial-for-stable-diffusion-automatic1111-data/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=bBxgtVD3ek4"><img src="https://img.youtube.com/vi/bBxgtVD3ek4/maxresdefault.jpg" width="100%" alt="Run ComfyUI and SwarmUI on Cloud GPUs: Full RunPod &amp; Massed Compute Setup Tutorial"></a><br><a href="https://www.youtube.com/watch?v=bBxgtVD3ek4"><b>Run ComfyUI and SwarmUI on Cloud GPUs: Full RunPod &amp; Massed Compute Setup Tutorial</b></a><br><a href="https://furkangozukara.com/videos/no-powerful-gpu-run-comfyui-and-swarmui-on-cloud-gpus-runpod-massed/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [RunPodCTL 1-Click Installer BAT for Fast RunPod File Transfers](https://furkangozukara.com/apps/runpodctl-1-click-installer-bat-for-fast-runpod-file-transfers/): RunPodCTL installer .bat file script that downloads runpodctl.exe to your C drive and adds it to your PATH for super fast file transfers between PC and pods.
+- [RunPod to Google Drive: Quickly Upload Files With runpodctl & Colab](https://furkangozukara.com/apps/runpod-to-google-drive-quickly-upload-files-with-runpodctl-colab/): RunPod files can be uploaded to Google Drive quickly with runpodctl and a Google Colab notebook, and every step is explained inside the notebook linked here.
+- [RunPod Cloud GPU Tutorials for AI: ComfyUI, SwarmUI, Training & More](https://furkangozukara.com/playlists/runpod-tutorials/): No powerful GPU? These tutorials run ComfyUI, SwarmUI, LoRA and model training, voice cloning, lip sync and other generative AI apps on RunPod cloud GPUs.
+- [Cloud GPU Guides: RunPod, Massed Compute, SimplePod, Kaggle](https://furkangozukara.com/topics/cloud-gpu/): Run every app on cloud GPUs: RunPod, Massed Compute (with the SECourses coupon), SimplePod and free Kaggle notebooks, with step-by-step guides.
+- [RunPod vs Massed Compute vs SimplePod for AI Compared](https://furkangozukara.com/guides/runpod-vs-massed-compute-vs-simplepod/): RunPod vs Massed Compute vs SimplePod for AI compared on hourly GPU prices, storage, disk speed and reliability, and how 1-click AI installers run on each.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI & SwarmUI on Massed Compute and RunPod: Cloud GPU Tutorial](https://www.patreon.com/posts/141537068)**: ComfyUI and SwarmUI set up in 1 click on Massed Compute and RunPod cloud GPUs, with multi-GPU backends for faster Qwen, FLUX and Wan 2.2 generation. ([guide](https://furkangozukara.com/apps/comfyui-swarmui-on-massed-compute-and-runpod-cloud-gpu-tutorial/))
+- **[Hugging Face Upload & Download Notebook: Private Repos & Multi Commit](https://www.patreon.com/posts/104672510)**: Hugging Face notebook that uploads and downloads models and files fast, with private repositories and multi commit support; V23 handles more token cases. ([guide](https://furkangozukara.com/apps/hugging-face-upload-download-notebook-private-repos-multi-commit/))
+- **[RunPod to Google Drive: Quickly Upload Files With runpodctl & Colab](https://www.patreon.com/posts/80924234)**: RunPod files can be uploaded to Google Drive quickly with runpodctl and a Google Colab notebook, and every step is explained inside the notebook linked here. ([guide](https://furkangozukara.com/apps/runpod-to-google-drive-quickly-upload-files-with-runpodctl-colab/))
+
+## ❓ Questions and answers
+
+**How do I install runpodctl on Windows?**
+
+Download `runpodctl_installer.bat` from the [Patreon post](https://www.patreon.com/posts/87505171) and double click it. It puts the program on your C drive and adds it to the PATH.
+
+**How do I copy a file from RunPod to my PC?**
+
+Run `runpodctl send` with the file name in the pod terminal, then paste the `runpodctl receive` command it prints into a terminal on your PC.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # runpodctl
 runpodctl is a CLI tool to automate / manage GPU pods for [runpod.io](https://runpod.io).
 
